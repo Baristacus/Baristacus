@@ -11,15 +11,6 @@
 
 <hr>
 
-<h3 align="center">📦 지금 만드는 것</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Baristacus/OpenLab.dibiBox/main/docs/logo.svg" width="64" alt="dibiBox 로고"><br>
-  <a href="https://github.com/Baristacus/OpenLab.dibiBox"><b>dibiBox (디비박스)</b></a><br>
-  내 서버에 두는 작은 DB 상자.<br>
-  프로젝트마다 SQLite DB 하나씩, HTTP API · MCP · S3 호환 저장소.
-</p>
-
 <h3 align="center">🛠 자주 쓰는 것</h3>
 
 <p align="center">
